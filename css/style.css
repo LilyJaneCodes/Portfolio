@@ -375,7 +375,9 @@ img {
   background-color: #FFFFFF;
   border-radius: var(--radius-md);
   padding: 1.5rem;
-  min-height: 145px;
+  min-height: 185px;
+  display: flex;
+  flex-direction: column;
 }
 
 .skills__card h3 {
@@ -443,6 +445,20 @@ img {
   justify-content: flex-start;
 }
 
+/* Logos des logiciels vidéo et audio */
+.skill--software img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+/* Icônes Montage son et Mixage */
+.skill__icon {
+  width: 42px;
+  height: 42px;
+  color: var(--color-olive);
+  flex-shrink: 0;
+}
 
 /* ==============================
    MES PROJETS
