@@ -8,7 +8,13 @@
 
     <meta name="description" content="Portfolio de Lily Jane D, développeuse Web Full-Stack et monteuse vidéo.">
 
-    <title>Lily Jane D | Développeuse Web Full-Stack</title>
+    <title>Lily Jane De Vries | Développeuse Web Full-Stack</title>
+
+    <!-- Google Fonts : Lora et Manrope -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Feuille de style CSS -->
     <link rel="stylesheet" href="css/style.css">
@@ -16,53 +22,648 @@
 
 <body>
 
-    <!-- Header -->
-    <header>
-        
+    <!-- Header -->     
+    <header class="header">
+    <div class="container header__container">
+
+        <a href="#accueil" class="header__logo">
+        Lily Jane De Vries
+        </a>
+
+        <nav class="header__nav" aria-label="Navigation principale">
+        <ul class="header__list">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#parcours">Parcours</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        </nav>
+
+    </div>
     </header>
 
     <!-- Contenu principal -->
     <main>
-        <h1>Bienvenue sur mon portfolio !</h1>
-        <p>Mon projet est correctement initialisé.</p>
+
         <!-- Section Accueil -->
-        <section id="accueil">
-            
+        
+        <section class="hero" id="accueil">
+        <div class="container hero__container">
+
+            <div class="hero__content">
+
+            <h1 class="hero__title">
+                LILY JANE<br>
+                DE VRIES
+            </h1>
+
+            <h2 class="hero__subtitle">
+                Développeuse Web Full-Stack
+                <br>
+                &amp; Monteuse Vidéo
+            </h2>
+
+            <p class="hero__description">
+                J’associe logique technique, sensibilité visuelle et créativité<br>
+                pour concevoir des expériences web fonctionnelles et soignées.
+            </p>
+
+            <div class="hero__actions">
+                <a href="#projets" class="button button--primary">
+                Découvrir mes projets
+                </a>
+
+                <a href="#contact" class="hero__contact">
+                Me contacter <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+
+            </div>
+
+            <div class="hero__image">
+                <img
+                    src="assets/images/portrait-lily.png"
+                    alt="Portrait de Lily Jane"
+                >
+            </div>
+
+        </div>
         </section>
 
         <!-- Section À propos -->
-        <section id="apropos">
-            
+        
+        <section class="about" id="apropos">
+        <div class="container">
+
+            <p class="section__eyebrow">02 - À PROPOS</p>
+
+            <div class="about__container">
+
+            <div class="about__intro">
+                <h2 class="about__title">Qui suis-je ?</h2>
+
+                <p class="about__subtitle">
+                Du montage vidéo au développement web
+                </p>
+
+                <div class="about__image">
+                <img
+                    src="assets/images/montagevideo_devweb.png"
+                    alt="Montage vidéo sur ordinateur et matériel informatique"
+                >
+                </div>
+            </div>
+
+            <div class="about__content">
+                <h3 class="about__heading">
+                Un parcours créatif tourné vers la technologie
+                </h3>
+
+                <p>
+                Après une licence d'esthétique du film obtenue en 2013,
+                j'ai évolué pendant près de douze ans dans l'audiovisuel
+                en tant que monteuse vidéo. Cette expérience m'a apporté
+                une sensibilité visuelle, de la rigueur et une habitude
+                du travail en équipe.
+                </p>
+
+                <p>
+                Mon intérêt pour la programmation, découvert en 2018
+                puis approfondi avec le CS50 de Harvard en 2020, m'a
+                progressivement conduite vers une reconversion
+                professionnelle. En juin 2026, j'ai décidé de franchir
+                le pas en intégrant la formation Développeur Web
+                d'OpenClassrooms.
+                </p>
+
+                <p>
+                Aujourd'hui, je souhaite associer créativité et
+                compétences techniques pour concevoir des applications
+                web fonctionnelles, accessibles et agréables à utiliser.
+                </p>
+            </div>
+
+            </div>
+        </div>
         </section>
 
         <!-- Section Compétences -->
-        <section id="competences">
-            
+        
+        <section class="skills" id="competences">
+        <div class="container">
+
+            <p class="section__eyebrow">03 - COMPÉTENCES</p>
+
+            <h2 class="skills__title">Mon univers technique</h2>
+
+            <p class="skills__subtitle">
+            Des compétences complémentaires pour concevoir et développer des applications web
+            </p>
+
+            <div class="skills__grid">
+
+            <!-- Front-End -->
+            <article class="skills__card">
+                <h3>Front-End</h3>
+
+                <div class="skills__list">
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="">
+                    <span>HTML5</span>
+                </div>
+
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="">
+                    <span>CSS3</span>
+                </div>
+
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="">
+                    <span>JavaScript</span>
+                </div>
+
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="">
+                    <span>React</span>
+                </div>
+                </div>
+            </article>
+
+            <!-- Back-End -->
+            <article class="skills__card">
+                <h3>Back-End</h3>
+
+                <div class="skills__list">
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="">
+                    <span>Node.js</span>
+                </div>
+
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" alt="">
+                    <span>Express</span>
+                </div>
+
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="">
+                    <span>MongoDB</span>
+                </div>
+
+                <div class="skill skill--text">
+                    <span class="skill__symbol skill__symbol--backend">⇄</span>
+                    <span>API REST</span>
+                </div>
+
+                <div class="skill skill--text">
+                    <span class="skill__symbol skill__symbol--backend">▧</span>
+                    <span>Architecture MVC</span>
+                </div>
+                </div>
+            </article>
+
+            <!-- Outils -->
+            <article class="skills__card">
+                <h3>Outils et environnement</h3>
+
+                <div class="skills__list">
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="">
+                    <span>Git</span>
+                </div>
+
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="">
+                    <span>GitHub</span>
+                </div>
+
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="">
+                    <span>VS Code</span>
+                </div>
+
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="">
+                    <span>Postman</span>
+                </div>
+
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="">
+                    <span>Figma</span>
+                </div>
+                </div>
+            </article>
+
+            <!-- Soft Skills -->
+            <article class="skills__card">
+                <h3>Soft Skills</h3>
+
+                <div class="skills__list">
+                <div class="skill skill--text">
+                    <span class="skill__symbol--soft">✧</span>
+                    <span>Créativité</span>
+                </div>
+
+                <div class="skill skill--text">
+                    <span class="skill__symbol--soft">✓</span>
+                    <span>Rigueur</span>
+                </div>
+
+                <div class="skill skill--text">
+                    <span class="skill__symbol--soft">♧</span>
+                    <span>Travail en équipe</span>
+                </div>
+
+                <div class="skill skill--text">
+                    <span class="skill__symbol--soft">↗</span>
+                    <span>Autonomie</span>
+                </div>
+
+                <div class="skill skill--text">
+                    <span class="skill__symbol--soft">◎</span>
+                    <span>Curiosité</span>
+                </div>
+                </div>
+            </article>
+
+            </div>
+        </div>
         </section>
 
         <!-- Section Projets -->
-        <section id="projets">
-            
+        
+        <section class="projects" id="projets">
+        <div class="container">
+
+            <p class="section__eyebrow">04 - MES PROJETS</p>
+
+            <h2 class="projects__title">
+            Des projets concrets, des compétences en action
+            </h2>
+
+            <p class="projects__subtitle">
+            Découvrez quelques réalisations qui illustrent mon parcours
+            et mes compétences en développement web
+            </p>
+
+            <div class="projects__grid">
+
+            <!-- Kasa -->
+            <article class="project__card">
+                <h3>Kasa</h3>
+
+                <img
+                class="project__image"
+                src="assets/images/kasa.png"
+                alt="Capture d'écran du projet Kasa"
+                >
+
+                <div class="project__details">
+                <h4>Description :</h4>
+                <p>
+                    Développement d'une application de location immobilière
+                    avec React. 
+                    <br>Création de composants réutilisables et mise
+                    en place d'une interface responsive.
+                </p>
+
+                <h4>Technologies :</h4>
+                <p>React - JavaScript - CSS</p>
+
+                <h4>Liens :</h4>
+                <div class="project__actions">
+                    <a href="https://lilyjanecodes.github.io/OpenClassroomsProjet5/" 
+                    class="button button--primary"
+                    target="_blank" rel="noopener noreferrer">
+                    Voir le projet
+                    </a>
+                    <a href="https://github.com/LilyJaneCodes/OpenClassroomsProjet5" 
+                    class="button button--secondary"
+                    target="_blank" rel="noopener noreferrer">
+                    Code source
+                    </a>
+                </div>
+                </div>
+            </article>
+
+            <!-- Mon Vieux Grimoire -->
+            <article class="project__card">
+                <h3>Mon Vieux Grimoire</h3>
+
+                <img
+                class="project__image"
+                src="assets/images/mon-vieux-grimoire.png"
+                alt="Capture d'écran du projet Mon Vieux Grimoire"
+                >
+
+                <div class="project__details">
+                <h4>Description :</h4>
+                <p>
+                    Développement d'un back-end pour une application de
+                    notation de livres. 
+                    <br>Conception d'une API REST,
+                    gestion des données et sécurisation des opérations.
+                </p>
+
+                <h4>Technologies :</h4>
+                <p>Node.js - Express - MongoDB</p>
+
+                <h4>Lien :</h4>
+                <div class="project__actions">
+                    <a href="https://github.com/LilyJaneCodes/OpenClassroomsProjet6" 
+                    class="button button--secondary"
+                    target="_blank" rel="noopener noreferrer">
+                    Code source
+                    </a>
+                </div>
+                </div>
+            </article>
+
+            <!-- Sophie Bluel -->
+            <article class="project__card">
+                <h3>Sophie Bluel</h3>
+
+                <img
+                class="project__image"
+                src="assets/images/sophie-bluel.png"
+                alt="Capture d'écran du projet Sophie Bluel"
+                >
+
+                <div class="project__details">
+                <h4>Description :</h4>
+                <p>
+                    Développement d'une galerie de projets dynamique avec
+                    JavaScript. 
+                    <br>Gestion des interactions et communication
+                    avec une API pour afficher les réalisations.
+                </p>
+
+                <h4>Technologies :</h4>
+                <p>JavaScript - HTML - CSS</p>
+
+                <h4>Lien :</h4>
+                <div class="project__actions">
+                    <a href="https://github.com/LilyJaneCodes/OpenClassroomsProjet3" 
+                    class="button button--secondary"
+                    target="_blank" rel="noopener noreferrer">
+                    Code source
+                    </a>
+                </div>
+                </div>
+            </article>
+
+            </div>
+        </div>
         </section>
 
         <!-- Section Parcours -->
-        <section id="parcours">
-            
+        
+        <section class="journey" id="parcours">
+        <div class="container">
+
+            <p class="section__eyebrow">05 - PARCOURS</p>
+
+            <h2 class="journey__title">Mon parcours</h2>
+
+            <p class="journey__subtitle">
+            De l'audiovisuel au développement web : un parcours guidé
+            par la créativité et l'envie d'apprendre
+            </p>
+
+            <div class="journey__grid">
+
+            <!-- Expérience professionnelle -->
+            <article class="journey__card">
+                <div class="journey__card-heading">
+                    <img src="assets/icons/experience.png" alt="" class="journey__icon">
+                    <h3>Expérience professionnelle</h3>
+                </div>
+
+                <div class="journey__item">
+                <h4>Monteuse Vidéo</h4>
+                <p class="journey__organization">
+                    Audiovisuel - Télévision, contenus web, musique et sport
+                </p>
+                <p class="journey__date">2013 - 2025</p>
+
+                <p>
+                    Au fil de mes expériences, j'ai travaillé sur différents
+                    types de productions audiovisuelles, en collaboration avec
+                    des équipes créatives et techniques. J'y ai développé
+                    mon sens du rythme, ma sensibilité visuelle, ma rigueur
+                    et ma capacité à respecter des contraintes de production
+                    et des délais.
+                </p>
+                </div>
+
+                <p class="journey__keywords">
+                Post-production · Collaboration créative · Production audiovisuelle
+                </p>
+            </article>
+
+            <!-- Formation -->
+            <article class="journey__card">
+                <div class="journey__card-heading">
+                    <img src="assets/icons/formation.png" alt="" class="journey__icon">
+                    <h3>Formation</h3>
+                </div>
+
+                <div class="journey__item">
+                <div class="journey__item-heading">
+                    <h4>Développeuse Web</h4>
+                    <img src="assets/icons/openclassrooms.png" alt="Logo OpenClassrooms" class="journey__organization-logo">
+                </div>
+                <p class="journey__organization">
+                    OpenClassrooms - 2026
+                </p>
+                <p>
+                    Formation orientée vers le développement Front-End et
+                    Back-End, la conception d'applications web et la gestion
+                    de projets.
+                </p>
+                </div>
+
+                <div class="journey__item">
+                <div class="journey__item-heading">
+                    <h4>Licence d'esthétique du film</h4>
+                    <img src="assets/icons/universiteparis1.png" 
+                    alt="Logo Université Paris 1 Panthéon-Sorbonne" 
+                    class="journey__organization-logo--paris1">
+                </div>
+                <p class="journey__organization">
+                    Université Paris 1 Panthéon-Sorbonne - 2013
+                </p>
+                <p>
+                    Formation universitaire consacrée à l'analyse
+                    cinématographique, à l'image et au langage audiovisuel.
+                </p>
+                </div>
+
+            </article>
+
+            </div>
+        </div>
         </section>
 
         <!-- Section Contact -->
-        <section id="contact">
-            
+        
+        <section class="contact" id="contact">
+        <div class="container">
+
+            <p class="section__eyebrow">06 - CONTACT</p>
+
+            <div class="contact__grid">
+
+            <!-- Coordonnées -->
+            <div class="contact__content">
+
+                <h2 class="contact__title">Parlons de votre projet</h2>
+
+                <p class="contact__subtitle">
+                Un projet, une opportunité ou simplement envie d'échanger ?
+                <br>
+                Je serais ravie de discuter avec vous.
+                </p>
+
+                <h3 class="contact__heading">ME CONTACTER</h3>
+
+                <ul class="contact__list">
+
+                <li>
+                    <img src="assets/icons/linkedin.png" alt="" class="contact__icon">
+                    <a href="https://www.linkedin.com/in/lilyjanedevries/"
+                    target="_blank" rel="noopener noreferrer">
+                    linkedin.com/in/lilyjanedevries/
+                    </a>
+                </li>
+
+                <li>
+                    <img src="assets/icons/github.png" alt="" class="contact__icon">
+                    <a href="https://github.com/LilyJaneCodes"
+                    target="_blank" rel="noopener noreferrer">
+                    git.com/LilyJaneCodes
+                    </a>
+                </li>
+
+                <li>
+                    <img src="assets/icons/email.png" alt="" class="contact__icon">
+                    <a href="mailto:lilyjane.devries@gmail.com">
+                    lilyjane.devries@gmail.com
+                    </a>
+                </li>
+
+                </ul>
+            </div>
+
+            <!-- Formulaire -->
+            <form class="contact__form">
+
+                <div class="form__group">
+                <label for="name">Nom</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Votre nom"
+                    required
+                >
+                </div>
+
+                <div class="form__group">
+                <label for="email">Adresse e-mail</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="exemple@email.com"
+                    required
+                >
+                </div>
+
+                <div class="form__group">
+                <label for="subject">Sujet</label>
+                <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    placeholder="Objet de votre message"
+                    required
+                >
+                </div>
+
+                <div class="form__group">
+                <label for="message">Message</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    placeholder="Écrivez votre message ici..."
+                    rows="5"
+                    required
+                ></textarea>
+                </div>
+
+                <button type="submit" class="button button--primary">
+                Envoyer le message
+                </button>
+
+            </form>
+
+            </div>
+        </div>
         </section>
 
     </main>
 
     <!-- Footer -->
-    <footer>
-        
+    
+    <footer class="footer">
+    <div class="container">
+
+        <div class="footer__top">
+
+        <div class="footer__identity">
+            <a href="#accueil" class="footer__logo">Lily Jane De Vries</a>
+            <p>Développeuse Web Full-Stack</p>
+        </div>
+
+        <div class="footer__right">
+            <nav class="footer__nav" aria-label="Navigation de pied de page">
+            <a href="#accueil">Accueil</a>
+            <a href="#apropos">À propos</a>
+            <a href="#competences">Compétences</a>
+            <a href="#projets">Projets</a>
+            <a href="#parcours">Parcours</a>
+            <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="footer__socials">
+                <a href="https://www.linkedin.com/in/lilyjanedevries/"
+                target="_blank" rel="noopener noreferrer"
+                aria-label="LinkedIn">
+                    <img src="assets/icons/linkedin_footer.png" alt="">
+                </a>
+
+                <a href="https://github.com/LilyJaneCodes"
+                target="_blank" rel="noopener noreferrer"
+                aria-label="GitHub">
+                    <img src="assets/icons/github_footer.png" alt="">
+                </a>
+            </div>
+        </div>
+
+        </div>
+
+        <div class="footer__bottom">
+        <p>© 2026 Lily Jane De Vries - Tous droits réservés.</p>
+        <a href="#accueil">Retour en haut ↑</a>
+        </div>
+
+    </div>
     </footer>
 
     <!-- Fichier JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
     <script src="js/script.js"></script>
 
 </body>
