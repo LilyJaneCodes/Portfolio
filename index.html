@@ -18,6 +18,8 @@
 
     <!-- Feuille de style CSS -->
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/tablette.css">
+    <link rel="stylesheet" href="css/mobile.css">
 </head>
 
 <body>
@@ -30,7 +32,21 @@
         Lily Jane De Vries
         </a>
 
-        <nav class="header__nav" aria-label="Navigation principale">
+        <button
+            class="header__toggle"
+            type="button"
+            aria-label="Ouvrir le menu"
+            aria-expanded="false"
+            aria-controls="primary-navigation"
+        >
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+        </button>
+
+        <nav class="header__nav" 
+        id="primary-navigation"
+        aria-label="Navigation principale">
         <ul class="header__list">
             <li><a href="#accueil">Accueil</a></li>
             <li><a href="#apropos">À propos</a></li>
@@ -223,6 +239,38 @@
                 </div>
             </article>
 
+                        <!-- Outils et environnement -->
+            <article class="skills__card">
+                <h3>Outils et environnement</h3>
+
+                <div class="skills__list">
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="">
+                    <span>Git</span>
+                </div>
+
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="">
+                    <span>GitHub</span>
+                </div>
+
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="">
+                    <span>VS Code</span>
+                </div>
+
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="">
+                    <span>Postman</span>
+                </div>
+
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="">
+                    <span>Figma</span>
+                </div>
+                </div>
+            </article>
+
             <!-- Montage Vidéo -->
             <article class="skills__card">
                 <h3>Montage Vidéo</h3>
@@ -297,38 +345,6 @@
                         </svg>
                         <span>Mixage</span>
                     </div>
-                </div>
-            </article>
-
-            <!-- Outils -->
-            <article class="skills__card">
-                <h3>Outils et environnement</h3>
-
-                <div class="skills__list">
-                <div class="skill">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="">
-                    <span>Git</span>
-                </div>
-
-                <div class="skill">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="">
-                    <span>GitHub</span>
-                </div>
-
-                <div class="skill">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="">
-                    <span>VS Code</span>
-                </div>
-
-                <div class="skill">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="">
-                    <span>Postman</span>
-                </div>
-
-                <div class="skill">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="">
-                    <span>Figma</span>
-                </div>
                 </div>
             </article>
 
@@ -619,7 +635,7 @@
                     <img src="assets/icons/github.png" alt="" class="contact__icon">
                     <a href="https://github.com/LilyJaneCodes"
                     target="_blank" rel="noopener noreferrer">
-                    git.com/LilyJaneCodes
+                    github.com/LilyJaneCodes
                     </a>
                 </li>
 

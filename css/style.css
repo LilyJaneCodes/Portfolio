@@ -792,7 +792,7 @@ img {
 
 
 /* ==============================
-   FOOTER
+   6. FOOTER
 ================================= */
 
 .footer {
@@ -878,11 +878,21 @@ img {
   font-size: 0.8125rem;
 }
 
-/* ========================================
-   6. FOOTER
-======================================== */
-
 
 /* ========================================
-   7. RESPONSIVE DESIGN
+   7. ACCESSIBILITÉ ET ÉTATS INTERACTIFS
 ======================================== */
+
+:focus-visible {
+    outline: 3px solid var(--color-terracotta);
+    outline-offset: 4px;
+}
+
+html {
+    scroll-padding-top: 1.5rem;
+}
+
+/* Le bouton hamburger est masqué sur desktop. */
+.header__toggle {
+    display: none;
+}
