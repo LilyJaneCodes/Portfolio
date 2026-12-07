@@ -44,17 +44,7 @@ if (menuToggle && headerNav) {
 }
 
 // ========================================
-// 2. INTERACTIONS
-// ========================================
-
-// Animations au scroll
-
-// Interactions avec les cartes projets
-
-// Interactions avec les compétences
-
-// ========================================
-// 3. FORMULAIRE DE CONTACT
+// 2. FORMULAIRE DE CONTACT
 // ========================================
 
 // Initialisation d'EmailJS

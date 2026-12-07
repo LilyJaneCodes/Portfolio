@@ -37,35 +37,25 @@ Je suis Lily Jane De Vries, développeuse web en formation chez OpenClassrooms. 
 
 ## Installation
 
-Pour lancer le projet en local :
+Ce projet est un site web statique. Pour le consulter en local :
 
 1. Cloner le dépôt :
 
-   ```bash
-   git clone URL_DU_DEPOT
-   ```
+git clone URL_DU_DEPOT
 
-2. Accéder au dossier du projet :
+2. Ouvrir le dossier du projet dans Visual Studio Code.
 
-   ```bash
-   cd NOM_DU_PROJET
-   ```
+3. Installer l'extension Live Server si nécessaire.
 
-3. Installer les dépendances :
+4. Faire un clic droit sur le fichier index.html, puis sélectionner Open with Live Server.
 
-   ```bash
-   npm install
-   ```
-
-4. Lancer le serveur de développement :
-
-   ```bash
-   npm run dev
-   ```
+Le portfolio s'ouvre alors dans le navigateur.
 
 ## Déploiement
 
-Le portfolio sera accessible en ligne via GitHub Pages.
+Le portfolio est hébergé sur GitHub Pages.
+
+Lien du site : https://lilyjanecodes.github.io/Portfolio/
 
 ## Auteur
 
