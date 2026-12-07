@@ -10,7 +10,7 @@
     ======================================== */
 
     html {
-        scroll-padding-top: 1rem;
+        scroll-padding-top: 4rem;
     }
 
     body {
@@ -26,9 +26,10 @@
     ======================================== */
 
     .header {
-        position: relative;
-        z-index: 100;
-        padding: 0.75rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 0.75rem 0;
     }
 
     .header__container {
