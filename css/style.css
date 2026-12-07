@@ -249,8 +249,8 @@ img {
   font-weight: var(--font-semibold);
 }
 
-.hero__contact span {
-  color: var(--color-terracotta);
+.hero__contact-arrow {
+    transform: translateY(3px);
 }
 
 .hero__image {
@@ -452,10 +452,27 @@ img {
 
 /* Icônes Soft Skills */
 .skill__symbol--soft {
-  color: var(--color-ochre);
-  width: 42px;
-  height: 42px;
-  font-size: 2rem !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+}
+
+.skill__symbol--soft svg {
+    width: 35px;
+    height: 35px;
+    fill: none !important;
+    stroke: currentColor !important;
+    stroke-width: 1.3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.skill__symbol--soft svg * {
+    fill: none !important;
+    stroke: #8F651B !important;
 }
 
 .skill--text {
@@ -475,6 +492,20 @@ img {
   height: 42px;
   color: var(--color-olive);
   flex-shrink: 0;
+}
+
+/* Réduction légère des logos logiciels */
+.skill--software img[src*="premierepro"],
+.skill--software img[src*="resolve"],
+.skill--software img[src*="mediacomposer"],
+.skill--software img[src*="finalcutprox"],
+.skill--software img[src*="Audition"] {
+    transform: scale(0.88);
+}
+
+/* Réduction légère des icônes Montage son et Mixage */
+.skill__icon {
+    transform: scale(0.90);
 }
 
 /* ==============================
