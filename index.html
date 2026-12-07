@@ -6,9 +6,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Portfolio de Lily Jane D, développeuse Web Full-Stack et monteuse vidéo.">
+    <meta name="description" content="Portfolio de Lily Jane De Vries, développeuse web full-stack junior : projets en HTML, CSS, JavaScript, React et Node.js, avec des compétences front-end et back-end, ainsi qu'en montage vidéo.">
 
-    <title>Lily Jane De Vries | Développeuse Web Full-Stack</title>
+    <title>Lily Jane De Vries | Développeuse Web Full-Stack Junior</title>
 
     <!-- Google Fonts : Lora et Manrope -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,6 +18,8 @@
 
     <!-- Feuille de style CSS -->
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/tablette.css">
+    <link rel="stylesheet" href="css/mobile.css">
 </head>
 
 <body>
@@ -30,7 +32,21 @@
         Lily Jane De Vries
         </a>
 
-        <nav class="header__nav" aria-label="Navigation principale">
+        <button
+            class="header__toggle"
+            type="button"
+            aria-label="Ouvrir le menu"
+            aria-expanded="false"
+            aria-controls="primary-navigation"
+        >
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+        </button>
+
+        <nav class="header__nav" 
+        id="primary-navigation"
+        aria-label="Navigation principale">
         <ul class="header__list">
             <li><a href="#accueil">Accueil</a></li>
             <li><a href="#apropos">À propos</a></li>
@@ -85,7 +101,7 @@
             <div class="hero__image">
                 <img
                     src="assets/images/portrait-lily.webp"
-                    alt="Portrait de Lily Jane"
+                    alt="Portrait de Lily Jane De Vries"
                 >
             </div>
 
@@ -212,13 +228,45 @@
                 </div>
 
                 <div class="skill skill--text">
-                    <span class="skill__symbol skill__symbol--backend">⇄</span>
+                    <span class="skill__symbol skill__symbol--backend" aria-hidden="true">⇄</span>
                     <span>API REST</span>
                 </div>
 
                 <div class="skill skill--text">
-                    <span class="skill__symbol skill__symbol--backend">▧</span>
+                    <span class="skill__symbol skill__symbol--backend" aria-hidden="true">▧</span>
                     <span>Architecture MVC</span>
+                </div>
+                </div>
+            </article>
+
+                        <!-- Outils et environnement -->
+            <article class="skills__card">
+                <h3>Outils et environnement</h3>
+
+                <div class="skills__list">
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="">
+                    <span>Git</span>
+                </div>
+
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="">
+                    <span>GitHub</span>
+                </div>
+
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="">
+                    <span>VS Code</span>
+                </div>
+
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="">
+                    <span>Postman</span>
+                </div>
+
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="">
+                    <span>Figma</span>
                 </div>
                 </div>
             </article>
@@ -266,7 +314,8 @@
                     </div>
 
                     <div class="skill skill--text">
-                        <svg class="skill__icon" xmlns="http://www.w3.org/2000/svg"
+                        <svg class="skill__icon" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg"
                             width="42" height="42" viewBox="0 0 24 24"
                             fill="none" stroke="currentColor" stroke-width="1.5"
                             stroke-linecap="round" stroke-linejoin="round">
@@ -281,7 +330,8 @@
                     </div>
 
                     <div class="skill skill--text">
-                        <svg class="skill__icon" xmlns="http://www.w3.org/2000/svg"
+                        <svg class="skill__icon" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg"
                             width="42" height="42" viewBox="0 0 24 24"
                             fill="none" stroke="currentColor" stroke-width="1.5"
                             stroke-linecap="round" stroke-linejoin="round">
@@ -300,65 +350,33 @@
                 </div>
             </article>
 
-            <!-- Outils -->
-            <article class="skills__card">
-                <h3>Outils et environnement</h3>
-
-                <div class="skills__list">
-                <div class="skill">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="">
-                    <span>Git</span>
-                </div>
-
-                <div class="skill">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="">
-                    <span>GitHub</span>
-                </div>
-
-                <div class="skill">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="">
-                    <span>VS Code</span>
-                </div>
-
-                <div class="skill">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="">
-                    <span>Postman</span>
-                </div>
-
-                <div class="skill">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="">
-                    <span>Figma</span>
-                </div>
-                </div>
-            </article>
-
             <!-- Soft Skills -->
             <article class="skills__card">
                 <h3>Soft Skills</h3>
 
                 <div class="skills__list">
                 <div class="skill skill--text">
-                    <span class="skill__symbol--soft">✧</span>
+                    <span class="skill__symbol--soft" aria-hidden="true">✧</span>
                     <span>Créativité</span>
                 </div>
 
                 <div class="skill skill--text">
-                    <span class="skill__symbol--soft">✓</span>
+                    <span class="skill__symbol--soft" aria-hidden="true">✓</span>
                     <span>Rigueur</span>
                 </div>
 
                 <div class="skill skill--text">
-                    <span class="skill__symbol--soft">♧</span>
+                    <span class="skill__symbol--soft" aria-hidden="true">♧</span>
                     <span>Travail en équipe</span>
                 </div>
 
                 <div class="skill skill--text">
-                    <span class="skill__symbol--soft">↗</span>
+                    <span class="skill__symbol--soft" aria-hidden="true">↗</span>
                     <span>Autonomie</span>
                 </div>
 
                 <div class="skill skill--text">
-                    <span class="skill__symbol--soft">◎</span>
+                    <span class="skill__symbol--soft" aria-hidden="true">◎</span>
                     <span>Curiosité</span>
                 </div>
                 </div>
@@ -399,8 +417,8 @@
                 <div class="project__details">
                 <h4>Description :</h4>
                 <p>
-                    Développement d'une application de location immobilière
-                    avec React. 
+                    Développement front-end d'une application web de location immobilière
+                    avec React.
                     <br>Création de composants réutilisables et mise
                     en place d'une interface responsive.
                 </p>
@@ -549,15 +567,14 @@
                 <div class="journey__item">
                 <div class="journey__item-heading">
                     <h4>Développeuse Web</h4>
-                    <img src="assets/icons/openclassrooms.png" alt="Logo OpenClassrooms" class="journey__organization-logo">
+                    <img src="assets/icons/openclassrooms.png" alt="" class="journey__organization-logo">
                 </div>
                 <p class="journey__organization">
                     OpenClassrooms - 2026
                 </p>
                 <p>
-                    Formation orientée vers le développement Front-End et
-                    Back-End, la conception d'applications web et la gestion
-                    de projets.
+                    Formation au développement web front-end et back-end, axée sur la conception 
+                    d'applications web, l'intégration d'interfaces utilisateur et la gestion de projets.
                 </p>
                 </div>
 
@@ -565,7 +582,7 @@
                 <div class="journey__item-heading">
                     <h4>Licence d'esthétique du film</h4>
                     <img src="assets/icons/universiteparis1.png" 
-                    alt="Logo Université Paris 1 Panthéon-Sorbonne" 
+                    alt=""
                     class="journey__organization-logo--paris1">
                 </div>
                 <p class="journey__organization">
@@ -619,7 +636,7 @@
                     <img src="assets/icons/github.png" alt="" class="contact__icon">
                     <a href="https://github.com/LilyJaneCodes"
                     target="_blank" rel="noopener noreferrer">
-                    git.com/LilyJaneCodes
+                    github.com/LilyJaneCodes
                     </a>
                 </li>
 

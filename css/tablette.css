@@ -1,0 +1,192 @@
+/* ========================================
+   RESPONSIVE DESIGN - TABLETTE
+   768 px à 1023 px
+======================================== */
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+
+    /* ========================================
+       1. STRUCTURE GÉNÉRALE
+    ======================================== */
+
+    .container {
+        width: min(100% - 3rem, var(--container-width));
+    }
+
+    /* ========================================
+       2. HEADER & NAVIGATION
+    ======================================== */
+
+    .header {
+        padding: 1.125rem 0;
+    }
+
+    .header__list {
+        gap: 1rem;
+    }
+
+    .header__list a {
+        font-size: 0.8125rem;
+    }
+
+    /* ========================================
+       3. ACCUEIL (HERO)
+    ======================================== */
+
+    .hero {
+        padding: 3rem 0;
+    }
+
+    .hero__container {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 320px);
+        align-items: start;
+        gap: 2rem;
+    }
+
+    .hero__title {
+        font-size: clamp(2.75rem, 5vw, 3.5rem);
+        margin-bottom: 1.25rem;
+    }
+
+    .hero__subtitle {
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .hero__description {
+        font-size: 1rem;
+        margin-bottom: 1.75rem;
+    }
+
+    .hero__actions {
+        gap: 1.5rem;
+        flex-wrap: wrap;
+    }
+
+    .hero__image {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 420 / 480;
+    }
+
+    .hero__image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center -20%;
+        transform: scale(1.20);
+    }
+
+    /* ========================================
+       4. À PROPOS
+    ======================================== */
+
+    .about {
+        padding-bottom: 3rem;
+    }
+
+    .about__container {
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: 2rem;
+    }
+
+    .about__image {
+        height: auto;
+        aspect-ratio: 4 / 3;
+    }
+
+    .about__content {
+        padding-top: 0.5rem;
+    }
+
+    /* ========================================
+       5. COMPÉTENCES
+    ======================================== */
+
+    .skills__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.5rem;
+        padding: 0 0.75rem;
+    }
+
+    .skills__card {
+        padding: 1.25rem 1rem;
+        min-height: 170px;
+    }
+
+    .skills__list {
+        gap: 0.5rem;
+    }
+
+    .skill img,
+    .skill__icon,
+    .skill__symbol,
+    .skill__symbol--soft {
+        width: 36px;
+        height: 36px;
+    }
+
+    .skill span {
+        font-size: 0.6875rem;
+    }
+
+    /* ========================================
+       6. PROJETS
+    ======================================== */
+
+    .projects__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.5rem;
+    }
+
+    .project__card {
+        padding: 1.25rem;
+    }
+
+    .project__image {
+        height: auto;
+        aspect-ratio: 16 / 10;
+    }
+
+    /* ========================================
+       7. PARCOURS
+    ======================================== */
+
+    .journey__grid {
+        gap: 1.25rem;
+        padding: 0;
+    }
+
+    .journey__card {
+        padding: 1.5rem;
+    }
+
+    .journey__card-heading h3 {
+        font-size: 1.25rem;
+    }
+
+    /* ========================================
+       8. CONTACT
+    ======================================== */
+
+    .contact__grid {
+        gap: 2rem;
+    }
+
+    .contact__form {
+        padding: 1.5rem;
+    }
+
+    .contact__heading {
+        font-size: 2.25rem;
+        margin: 2.5rem 0 2rem;
+    }
+
+    /* ========================================
+       9. FOOTER
+    ======================================== */
+
+    .footer__nav {
+        gap: 1rem;
+    }
+}

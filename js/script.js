@@ -1,26 +1,50 @@
-
 // ========================================
 // 1. MENU DE NAVIGATION
 // ========================================
 
-// Gestion du menu mobile
+const menuToggle = document.querySelector(".header__toggle");
+const headerNav = document.querySelector(".header__nav");
+const navLinks = document.querySelectorAll(".header__list a");
 
-// Navigation entre les sections
+// Ouverture et fermeture du menu mobile
+if (menuToggle && headerNav) {
 
-// Mise en évidence de la section active
+    menuToggle.addEventListener("click", () => {
+        const isExpanded =
+            menuToggle.getAttribute("aria-expanded") === "true";
+
+        menuToggle.setAttribute("aria-expanded", String(!isExpanded));
+
+        menuToggle.setAttribute(
+            "aria-label",
+            isExpanded ? "Ouvrir le menu" : "Fermer le menu"
+        );
+
+        headerNav.classList.toggle("is-open", !isExpanded);
+    });
+
+    // Fermeture après un clic sur un lien
+    navLinks.forEach(link => {
+        link.addEventListener("click", () => {
+            headerNav.classList.remove("is-open");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.setAttribute("aria-label", "Ouvrir le menu");
+        });
+    });
+
+    // Fermeture avec la touche Échap
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape") {
+            headerNav.classList.remove("is-open");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.setAttribute("aria-label", "Ouvrir le menu");
+            menuToggle.focus();
+        }
+    });
+}
 
 // ========================================
-// 2. INTERACTIONS
-// ========================================
-
-// Animations au scroll
-
-// Interactions avec les cartes projets
-
-// Interactions avec les compétences
-
-// ========================================
-// 3. FORMULAIRE DE CONTACT
+// 2. FORMULAIRE DE CONTACT
 // ========================================
 
 // Initialisation d'EmailJS

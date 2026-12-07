@@ -128,9 +128,18 @@ img {
 }
 
 .header {
-  width: 100%;
-  padding: 1.5rem 0;
-  background-color: #FFFFFF;
+   position: sticky;
+   top: 0;
+   z-index: 1000;
+
+   width: 100%;
+   padding: 1rem 0;
+
+   background-color: rgba(255, 255, 255, 0.95);
+   backdrop-filter: blur(10px);
+   -webkit-backdrop-filter: blur(10px);
+
+   box-shadow: 0 2px 12px rgba(59, 51, 45, 0.06);
 }
 
 .header__container {
@@ -174,7 +183,7 @@ img {
 ================================= */
 
 .hero {
-  padding: 4.375rem 0;
+  padding: 2.5rem 0;
 }
 
 .hero__container {
@@ -272,7 +281,7 @@ img {
 ================================= */
 
 .about {
-  padding: 3rem 0 5rem;
+  padding: 2.5rem 0 4rem;
   background-color: #FFFFFF;
 }
 
@@ -345,7 +354,7 @@ img {
 ================================= */
 
 .skills {
-  padding: 3rem 0 4rem;
+  padding: 2.5rem 0 4rem;
   background-color: var(--color-cream);
 }
 
@@ -378,6 +387,14 @@ img {
   min-height: 185px;
   display: flex;
   flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .skills__card:hover {
+        transform: scale(1.03);
+        box-shadow: 0 8px 20px rgba(59, 51, 45, 0.12);
+    }
 }
 
 .skills__card h3 {
@@ -465,7 +482,7 @@ img {
 ================================= */
 
 .projects {
-  padding: 3rem 0 4rem;
+  padding: 2.5rem 0 4rem;
   background-color: #FFFFFF;
 }
 
@@ -496,6 +513,14 @@ img {
   background-color: var(--color-cream);
   border-radius: var(--radius-md);
   padding: 1.5rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .project__card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(59, 51, 45, 0.12);
+  }
 }
 
 .project__card h3 {
@@ -562,7 +587,7 @@ img {
 ================================= */
 
 .journey {
-  padding: 3rem 0 4rem;
+  padding: 2.5rem 0 4rem;
   background-color: var(--color-cream);
 }
 
@@ -594,6 +619,14 @@ img {
   padding: 2rem;
   display: flex;
   flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .journey__card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(59, 51, 45, 0.12);
+  }
 }
 
 .journey__card-heading {
@@ -684,7 +717,7 @@ img {
 ================================= */
 
 .contact {
-  padding: 3rem 0 5rem;
+  padding: 2.5rem 0 5rem;
   background-color: #FFFFFF;
 }
 
@@ -792,7 +825,7 @@ img {
 
 
 /* ==============================
-   FOOTER
+   6. FOOTER
 ================================= */
 
 .footer {
@@ -878,11 +911,21 @@ img {
   font-size: 0.8125rem;
 }
 
-/* ========================================
-   6. FOOTER
-======================================== */
-
 
 /* ========================================
-   7. RESPONSIVE DESIGN
+   7. ACCESSIBILITÉ ET ÉTATS INTERACTIFS
 ======================================== */
+
+:focus-visible {
+    outline: 3px solid var(--color-terracotta);
+    outline-offset: 4px;
+}
+
+html {
+    scroll-padding-top: 4.45rem;
+}
+
+/* Le bouton hamburger est masqué sur desktop. */
+.header__toggle {
+    display: none;
+}
